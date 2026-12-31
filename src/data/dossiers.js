@@ -1562,6 +1562,246 @@ export const DOSSIERS_MAP = {
       },
     ],
   },
+
+  'russia-ukraine-war-2026': {
+    slug: 'russia-ukraine-war-2026',
+    caseNumber: 'OPS-2026',
+    year: '2026',
+    title: 'RUSSIA-UKRAINE WAR: 2026',
+    subLabelLine1: 'WAR',
+    subLabelLine2: 'OPERATIONS',
+    location: 'UKRAINE & DEEP INSIDE RUSSIA',
+    coordinates: '50.450° N, 30.523° E',
+    heroImage: '/images/ru-war-1.jpg',
+    leadParagraph:
+      'Nearly five years into the conflict, 2026 shifted toward drone attrition, deep strikes, and four major Ukrainian counteroffensives—closing with pre-ceasefire energy strikes across Kyiv and the largest multi-stage POW exchange of the war.',
+    followUpParagraph:
+      'Beginning in February 2026, Ukrainian forces launched coordinated counteroffensives across eastern Dnipropetrovsk, Donetsk, and Zaporizhzhia oblasts, achieving a net monthly territorial gain by April 2026 for the first time since the 2024 Kursk offensive.',
+    keySpecs: [
+      { label: 'CAMPAIGN WINDOW', value: 'FEB–DEC 2026' },
+      { label: 'EXECUTED BY', value: 'RF ARMED FORCES / AFU' },
+      { label: 'RU MIL. DEATHS (CONF.)', value: '300,131+' },
+      { label: 'UA CIV. DEATHS (UN)', value: '18,342 TOTAL' },
+      { label: 'COUNTEROFFENSIVES', value: '4 NAMED OPS' },
+      { label: 'YEAR-END POW SWAP', value: '350/SIDE × 2 + 1,002' },
+    ],
+    youtubeEmbed: {
+      url: 'https://www.youtube.com/embed/H1p6QZWn4rE',
+      title: 'Russia-Ukraine brief ceasefire takes effect after prisoner swap',
+      label: 'AL JAZEERA // DEC 31, 2026 (01:41)',
+      caption:
+        "A New Year's truce between Russia and Ukraine took effect following a new wave of escalated attacks, with 350 prisoners of war from each side exchanged hours before the ceasefire.",
+      sourceUrl:
+        'https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap',
+      sourceLabel: 'Watch on Al Jazeera ↗',
+      isShort: true,
+    },
+    fullDossierSections: [
+      {
+        id: 'ru-sec-1',
+        number: 'SECTION 01',
+        title: 'Battlefield Overview & The 2026 Strategic Shift',
+        intro:
+          'Rather than sweeping mechanized breakthroughs, 2026 evolved into a contest of long-range attrition, robotics, unmanned systems, and localized counteroffensives.',
+        points: [
+          {
+            label: 'First Net Monthly Territorial Gain Since 2024',
+            text: 'Beginning in February 2026, Ukrainian forces launched coordinated counteroffensives across eastern Dnipropetrovsk Oblast, northern and southwestern Donetsk Oblast, and northeastern Zaporizhzhia Oblast. By April 2026, Ukraine achieved a monthly net gain of territory over Russia for the first time since the 2024 Kursk offensive—marking the largest Ukrainian offensive inside the country since 2023.',
+          },
+          {
+            label: "Disrupting Russia's Spring–Summer Offensive",
+            text: 'Ukrainian military leadership (Oleksandr Syrskyi, Mykhailo Drapatyi, Oleh Apostol, and Andriy Biletsky) utilized localized mechanized maneuvers paired with dense drone coverage to prevent Russian forces from executing their planned 2026 spring–summer offensive.',
+          },
+          {
+            label: 'End-of-Year Momentum',
+            text: 'Even as Russia continued grinding assaults along the eastern front—including west of Huliaipole toward Orikhiv—Ukrainian forces recorded fresh advances in northern Kharkiv Oblast, the Slovyansk direction, Kostyantynivka, and the Chasiv Yar tactical area in late December 2026.',
+          },
+        ],
+      },
+      {
+        id: 'ru-sec-2',
+        number: 'SECTION 02',
+        title: "Ukraine's Four Named 2026 Counteroffensives",
+        intro:
+          "Four major named operations defined Kyiv's effort to reclaim tactical initiative across northern, eastern, and southeastern sectors.",
+        points: [
+          {
+            label: 'Operation Vivaldi',
+            text: 'Focused on pushing Russian forces back from critical Ukrainian supply routes and disrupting southern/eastern logistics, including advances around Ridkodub.',
+          },
+          {
+            label: 'Operation Bear Trap (November 2026)',
+            text: 'Conducted in northeastern Ukraine, liberating 14 settlements in the Kharkiv region.',
+          },
+          {
+            label: 'Operation Whale (Publicized December 2026)',
+            text: "Carried out in the southeast with heavy drone support (National Guard's Lasar's Group, K-2 Regiment, Special Operations Center A). Ukrainian commanders reported reclaiming 37 settlements and ~875 sq km (ISW independently confirmed at least 383 sq km), inflicting ~5,000 Russian casualties, knocking the Russian 144th Motor Rifle Division out of action as an organized force, and reaching areas near a lithium, tantalum, niobium, and beryllium deposit captured by Russia in June 2025.",
+          },
+          {
+            label: 'Operation Veles',
+            text: "Highlighted by Ukraine's Khartiia unit as the world's first full-scale underground counteroffensive maneuver, with Ukrainian troops reportedly advancing 15 kilometers (9 miles) underground to bypass Russian surface defenses and strike behind enemy lines.",
+          },
+        ],
+      },
+      {
+        id: 'ru-sec-3',
+        number: 'SECTION 03',
+        title: 'Year-End Strikes & Domestic Missile Campaign (Late Dec 2026)',
+        intro:
+          'Both sides closed out December 2026 with intensified long-range strikes aimed at degrading infrastructure and military supply chains.',
+        points: [
+          {
+            label: 'Pre-Ceasefire Energy Infrastructure Barrage (Dec 29–30, 2026)',
+            text: "Hours before the scheduled New Year's ceasefire began at 23:01 Kyiv time on December 30, Russia launched a heavy missile and long-range drone barrage knocking out electricity in seven of the 10 districts of Kyiv. ISW analysts noted Russia appeared to time massive strike packages immediately before and after short-term holiday truces.",
+          },
+          {
+            label: "Ukraine's All-Domestic Missile Strike (Dec 27, 2026)",
+            text: 'President Volodymyr Zelenskyy announced Ukraine struck a target inside Russia using exclusively domestically produced missiles (FP-5, Neptune, Sapsan, and FP-7) for the first time, hitting the Elektrodetal plant in Bryansk Oblast—a supplier of electrical connectors for Iskander-K, Su-34, and Su-35 systems.',
+          },
+          {
+            label: 'Kerch Bridge, Airbases & Cross-Border Spillover',
+            text: 'Ukraine struck the Kerch Bridge on Dec 20–21 (suspending rail traffic) and hit Russian Su-34 aircraft at Khanskaya Airbase in Adygea on Dec 30. In Kursk, the local governor reported a Ukrainian drone strike killed 18+ in Lgov on Dec 30 (unverified). Meanwhile, a Russian drone crashed in Moldova on Dec 27 (three others violated airspace), and President Putin acknowledged a Russian missile crossed into Finland.',
+          },
+        ],
+      },
+      {
+        id: 'ru-sec-4',
+        number: 'SECTION 04',
+        title: 'Casualties, Losses & Humanitarian Toll (2026 Verified Data)',
+        intro:
+          'Open-source investigators, UN monitors, and independent journalists released major year-end updates documenting the scale of human losses.',
+        points: [
+          {
+            label: 'Identified Russian Military Deaths & Leaked Mortality Data',
+            text: 'By Dec 18, 2026, Mediazona, BBC News Russian, and volunteers confirmed 300,131 deceased Russian military personnel (~141,988 added in 2026), including 100,000+ volunteers, 8,157 officers, and 17 generals (3 killed in 2026: Alexander Otroshchenko, Valery Plokhotnyuk, and Maj. Gen. Anton Grunis). On Nov 1, 2026, Cyber Partisans and Silent Crow leaked unpublished Rosstat mortality data.',
+          },
+          {
+            label: 'Ukrainian Civilian Casualties',
+            text: 'The UN Monitoring Mission confirmed 3,305 civilian deaths in Jan–Nov 2026 (18,342 total since Feb 2022). Between June and November alone, at least 2,087 civilians were killed and 12,390 injured. The deadliest single attack occurred on Nov 2, 2026, when nine Russian aerial bombs hit Komyshuvakha near Zaporizhzhia, killing 72 people.',
+          },
+          {
+            label: 'Russian Civilian & Captivity Toll',
+            text: "Russia's Investigative Committee cited 1,472 Russian civilian deaths since 2022 (as of July 2026), while CIT recorded 583 civilian fatalities in Jan–Oct 2026 (peaking with 122 in August). Ukrainian authorities and UN Special Rapporteur Mariana Katzarova cited at least 438 Ukrainian deaths in Russian captivity since 2022.",
+          },
+        ],
+      },
+      {
+        id: 'ru-sec-5',
+        number: 'SECTION 05',
+        title: 'Holiday Ceasefires & Record Year-End POW Exchanges',
+        intro:
+          'Diplomacy closed out 2026 around a sequence of short-term truces and the largest multi-stage prisoner swap of the war.',
+        points: [
+          {
+            label: 'Three Holiday Ceasefires',
+            text: "The New Year's ceasefire—the second of three scheduled holiday truces—took effect at 23:01 Kyiv time on Dec 30 through early Jan 2, 2027, with a third two-day truce scheduled around Orthodox Christmas on Jan 7, 2027.",
+          },
+          {
+            label: 'Largest Prisoner Exchange of the War',
+            text: 'On Dec 30–31, 2026, Russia and Ukraine executed the ninth POW swap of the year, freeing 350 prisoners per side each day at the Novaya Huta crossing. Combined with the Dec 15–16 phase (1,002 Ukrainians returned), this marked the largest multi-stage POW exchange since 2022.',
+          },
+        ],
+      },
+    ],
+    timeline: [
+      {
+        id: 'ru-t1',
+        timestamp: 'FEB – APR 2026',
+        title: 'COORDINATED COUNTEROFFENSIVES & NET GAIN',
+        description:
+          'Ukraine launches offensives across Dnipropetrovsk, Donetsk, and Zaporizhzhia, achieving a monthly net territorial gain by April 2026 for the first time since 2024.',
+        media: {
+          type: 'photo',
+          src: '/images/ru-war-1.jpg',
+          caption: 'FIG 01 // DESTROYED ARMORED COLUMN ALONG CONTESTED FRONT',
+        },
+      },
+      {
+        id: 'ru-t2',
+        timestamp: 'NOV 1–2, 2026',
+        title: 'ROSSTAT LEAK & KOMYSHUVAKHA BOMBING',
+        description:
+          'Cyber Partisans & Silent Crow leak unpublished Rosstat mortality data (Nov 1); nine Russian aerial bombs hit Komyshuvakha near Zaporizhzhia, killing 72 civilians (Nov 2).',
+        media: {
+          type: 'photo',
+          src: '/images/ru-war-4.webp',
+          caption: 'FIG 02 // RESIDENTIAL INFRASTRUCTURE DAMAGE & CIVILIAN TOLL',
+        },
+      },
+      {
+        id: 'ru-t3',
+        timestamp: 'NOV – DEC 2026',
+        title: 'OPERATION BEAR TRAP, WHALE & VELES',
+        description:
+          'Bear Trap liberates 14 Kharkiv settlements; Operation Whale reclaims 37 settlements (~383 sq km ISW-confirmed); Khartiia executes a 15 km underground maneuver in Operation Veles.',
+        media: {
+          type: 'photo',
+          src: '/images/ru-war-2.jpg',
+          caption: 'FIG 03 // DOWNED RUSSIAN AIRCRAFT WRECKAGE IN COMBAT SECTOR',
+        },
+      },
+      {
+        id: 'ru-t4',
+        timestamp: 'DEC 20–27, 2026',
+        title: 'KERCH BRIDGE & ALL-DOMESTIC MISSILE STRIKE',
+        description:
+          'Kerch Bridge struck Dec 20–21 suspending rail traffic; Ukraine conducts its first all-domestic missile strike (FP-5, Neptune, Sapsan, FP-7) on Bryansk Elektrodetal plant (Dec 27).',
+        media: null,
+      },
+      {
+        id: 'ru-t5',
+        timestamp: 'DEC 29–31, 2026',
+        title: 'KYIV ENERGY BARRAGE & RECORD POW SWAP',
+        description:
+          'Pre-ceasefire barrage cuts power in 7 of 10 Kyiv districts; New Year truce begins 23:01 Dec 30; 350 prisoners per side freed daily at Novaya Huta (Dec 30–31).',
+        media: {
+          type: 'photo',
+          src: '/images/ru-war-3.jpg',
+          caption: 'FIG 04 // URBAN DEVASTATION PRIOR TO YEAR-END CEASEFIRE',
+        },
+      },
+    ],
+    videos: [],
+    photos: [
+      {
+        id: 'ru-p1',
+        src: '/images/ru-war-1.jpg',
+        caption: 'FIG 01 // DESTROYED ARMORED COLUMN ALONG CONTESTED FRONT',
+      },
+      {
+        id: 'ru-p2',
+        src: '/images/ru-war-2.jpg',
+        caption: 'FIG 02 // DOWNED RUSSIAN AIRCRAFT WRECKAGE IN COMBAT SECTOR',
+      },
+      {
+        id: 'ru-p3',
+        src: '/images/ru-war-3.jpg',
+        caption: 'FIG 03 // URBAN DEVASTATION IN EASTERN FRONT SECTOR',
+      },
+      {
+        id: 'ru-p4',
+        src: '/images/ru-war-4.webp',
+        caption: 'FIG 04 // RESIDENTIAL INFRASTRUCTURE DAMAGE & CIVILIAN IMPACT',
+      },
+    ],
+    caseFiles: [
+      {
+        id: 'ru-cf1',
+        code: 'REC-01 // 2026 CAMPAIGN & HUMANITARIAN LOG',
+        operationName: 'Russia-Ukraine War (2026 Campaign & Year-End Status)',
+        participatingUnits:
+          'Armed Forces of Ukraine (AFU, Lasar’s Group, K-2 Regiment, Special Operations Center A, Khartiia), Russian Armed Forces',
+        keyFigures:
+          'Volodymyr Zelenskyy, Oleksandr Syrskyi, Mykhailo Drapatyi, Oleh Apostol, Andriy Biletsky, Vladimir Putin',
+        outcome:
+          'Four named Ukrainian counteroffensives; 300,131+ confirmed Russian military deaths; 18,342 UN-verified Ukrainian civilian deaths; record multi-stage Dec 2026 POW exchange.',
+        sources:
+          'Mediazona / BBC News Russian, UN Monitoring Mission, ISW, Conflict Intelligence Team, AFU Disclosures.',
+        drawerNote:
+          'Marked Ukraine’s first net monthly territorial gain since the 2024 Kursk offensive and first strike using exclusively domestic missiles (Dec 27, 2026).',
+      },
+    ],
+  },
 }
 
 export function getDossierBySlug(slug) {

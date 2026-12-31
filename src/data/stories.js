@@ -182,19 +182,18 @@ export const archiveCases = [
     route: '/case/havana-port-strikes',
   },
   {
-    id: 'stuxnet-olympic',
-    caseNumber: 'OPS-2010',
-    title: 'Operation Olympic Games',
-    year: '2010',
-    location: 'NATANZ, IRAN',
-    accent: '#E63946',
+    id: 'russia-ukraine-war-2026',
+    caseNumber: 'OPS-2026',
+    title: 'RUSSIA-UKRAINE WAR: 2026',
+    year: '2026',
+    location: 'Ukraine & Deep Inside Russia',
+    accent: '#D3FD50',
     category: 'operations',
     categories: ['operations'],
     summary:
-      'Covert cyber-sabotage campaign deploying the Stuxnet worm to physically degrade uranium enrichment centrifuges.',
-    image:
-      'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80',
-    route: '/case/stuxnet-olympic',
+      'Nearly five years into the conflict, 2026 shifted toward drone attrition, deep strikes, and four major Ukrainian counteroffensives—closing with pre-ceasefire energy strikes across Kyiv and the largest multi-stage POW exchange of the war.',
+    image: '/images/ru-war-1.jpg',
+    route: '/case/russia-ukraine-war-2026',
   },
   {
     id: 'iran-nuclear-hormuz',
