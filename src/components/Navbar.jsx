@@ -9,24 +9,6 @@ const NAV_LINKS = [
   { label: 'Evidence', href: '#evidence-tapes' },
 ]
 
-function GeometricAsterisk({ className = 'w-4 h-4' }) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.75"
-      className={className}
-      aria-hidden="true"
-    >
-      <line x1="12" y1="2" x2="12" y2="22" />
-      <line x1="2" y1="12" x2="22" y2="12" />
-      <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
-      <line x1="19.07" y1="4.93" x2="4.93" y2="19.07" />
-    </svg>
-  )
-}
-
 export default function Navbar({ onOpenMenu }) {
   const [isScrolled, setIsScrolled] = useState(false)
 
@@ -53,7 +35,6 @@ export default function Navbar({ onOpenMenu }) {
             className="inline-flex items-center gap-3 text-[#F5F2EE] cursor-pointer shrink-0"
           >
             <X09Logo className="h-7 md:h-9 w-auto" />
-            <GeometricAsterisk className="w-4 h-4" />
           </a>
 
           <nav
