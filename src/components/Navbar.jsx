@@ -24,17 +24,17 @@ export default function Navbar({ onOpenMenu }) {
       {/* Left Brand & Center Links */}
       <header
         style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-        className={`fixed top-0 left-0 right-0 z-50 h-auto py-2 md:py-0 md:h-14 text-[#F5F2EE] transition-colors duration-300 ${isScrolled
+        className={`fixed top-0 left-0 right-0 z-50 h-auto py-2 text-[#F5F2EE] transition-colors duration-300 ${isScrolled
           ? 'bg-[#0A0909]/80 backdrop-blur-md border-b border-[#2A2020]'
           : 'bg-transparent'
           }`}
       >
-        <div className="relative w-full h-full pl-2 md:pl-10 pr-40 sm:pr-56 flex items-center justify-between gap-4">
+        <div className="relative w-full h-full pl-2 pr-40 sm:pr-56 flex items-center justify-between gap-4">
           <a
             href="#top"
             className="inline-flex items-center gap-3 text-[#F5F2EE] cursor-pointer shrink-0"
           >
-            <X09Logo className="h-[42px] md:h-9 w-auto" />
+            <X09Logo className="h-[42px] md:h-[60px] w-auto" />
           </a>
 
           <nav
