@@ -62,7 +62,7 @@ export function K72HeaderNav({
       </div>
 
       {/* Top-Left Crisp Black X09 Logo */}
-      <header className="fixed top-2 left-2 md:top-0 md:left-0 z-50 md:h-14 md:pl-4 flex items-center">
+      <header className="fixed top-2 left-2 z-50 flex items-center">
         <a
           href="/"
           onClick={(e) => {
@@ -71,7 +71,7 @@ export function K72HeaderNav({
           }}
           className="inline-flex items-center text-[#000000] cursor-pointer"
         >
-          <X09Logo className="h-[42px] md:h-9 w-auto" />
+          <X09Logo className="h-[42px] md:h-[60px] w-auto" />
         </a>
       </header>
 
