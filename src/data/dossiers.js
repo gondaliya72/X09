@@ -1383,6 +1383,185 @@ export const DOSSIERS_MAP = {
       },
     ],
   },
+
+  'havana-port-strikes': {
+    slug: 'havana-port-strikes',
+    caseNumber: 'OPS-2026',
+    year: '2026',
+    title: 'HAVANA PORT STRIKES',
+    subLabelLine1: 'AIRSTRIKE',
+    subLabelLine2: 'OPERATIONS',
+    location: 'HAVANA HARBOR, CUBA (~145 KM FROM FLORIDA)',
+    coordinates: '23.136° N, 82.345° W',
+    heroImage: '/images/havana-3.jpg',
+    leadParagraph:
+      'Pre-dawn stealth airstrikes hit a naval shipyard and military warehouses in Havana Harbor, closing out 2026 with the most direct U.S. military action against Cuba since 1961 amid sharp legal scrutiny under the 1973 War Powers Resolution.',
+    followUpParagraph:
+      'At approximately 1:25 a.m. EST on December 28, 2026, U.S. President Donald Trump authorized the operation, with USAF F-35A stealth fighter jets under U.S. Southern Command initiating strikes at 01:57 EST (06:57 UTC) from outside Cuban airspace.',
+    keySpecs: [
+      { label: 'DATE', value: 'DEC 28, 2026' },
+      { label: 'TIME', value: '01:57 EST / 06:57 UTC' },
+      { label: 'EXECUTED BY', value: 'USAF F-35A / SOUTHCOM' },
+      { label: 'ORDNANCE', value: '32 BOMBS (6 EXPLOSIONS)' },
+      { label: 'CASUALTIES / IMPACT', value: '1 INJURED · 4 WAREHOUSES' },
+      { label: 'LEGAL SCRUTINY', value: 'UN ART. 2(4) / 1973 WPR' },
+    ],
+    fullDossierSections: [
+      {
+        id: 'hp-sec-1',
+        number: 'SECTION 01',
+        title: 'Stated Objective vs. Independent Evidence',
+        intro:
+          'Washington framed the strike as a defensive counter-proliferation action, while independent analysts questioned the capabilities of the systems shown.',
+        points: [
+          {
+            label: 'Official Rationale',
+            text: 'President Trump and Defense Secretary Pete Hegseth stated the strike aimed to eliminate an alleged Cuban offensive drone and missile program, claiming drones, missiles, and torpedoes posed a "direct threat to our homeland."',
+          },
+          {
+            label: 'Independent Assessment',
+            text: 'Defense experts reviewing photos posted by U.S. officials described the depicted systems as mostly short- to medium-range reconnaissance drones that likely do not pose an immediate threat to the U.S. mainland.',
+          },
+        ],
+      },
+      {
+        id: 'hp-sec-2',
+        number: 'SECTION 02',
+        title: 'Execution, Targets & Casualties',
+        intro:
+          'Stealth aircraft operated from outside Cuban airspace to strike port infrastructure in Havana Harbor.',
+        points: [
+          {
+            label: 'Force & Munitions',
+            text: 'Carried out by U.S. Southern Command using USAF F-35A stealth fighter jets deploying precision-guided munitions. Trump told Fox News that fighter jets dropped 32 bombs on the target, while an AFP reporter in Havana heard six explosions.',
+          },
+          {
+            label: 'Damage & Casualties',
+            text: 'Strikes hit the La Habana Naval Shipyard and adjacent military warehouse facilities roughly 145 km (90 miles) from Florida. U.S. officials reported four warehouses were struck; Cuban President Miguel Díaz-Canel stated one person was injured and military facility infrastructure was damaged.',
+          },
+        ],
+      },
+      {
+        id: 'hp-sec-3',
+        number: 'SECTION 03',
+        title: 'Immediate Context (2026 Escalation)',
+        intro:
+          'The strike followed a year-long U.S. fuel blockade and severe economic contraction across Cuba.',
+        points: [
+          {
+            label: 'Economic & Humanitarian Pressure',
+            text: 'Tightened U.S. sanctions and a year-long fuel blockade triggered acute electricity, medicine, and water shortages in Cuba, with Havana projecting a 12% GDP contraction in 2026.',
+          },
+          {
+            label: 'Historical Precedent',
+            text: "The operation represents the most direct U.S. military action against Cuba since the 1961 Bay of Pigs Invasion and made Cuba the eighth country struck by the U.S. during Trump's second term.",
+          },
+        ],
+      },
+      {
+        id: 'hp-sec-4',
+        number: 'SECTION 04',
+        title: 'Legal & Global Fallout',
+        intro:
+          'International law scholars, U.S. lawmakers, and foreign governments challenged the strike’s legality while commercial aviation temporarily halted.',
+        points: [
+          {
+            label: 'International Law & UN Charter',
+            text: "Legal experts, Amnesty International, and Cuba's UN Mission condemned the strike as likely unlawful under Article 2(4) of the UN Charter, noting the U.S. had not publicly demonstrated an armed attack or imminent threat required for Article 51 self-defense.",
+          },
+          {
+            label: 'U.S. War Powers & Polling',
+            text: 'Both Democratic and Republican lawmakers questioned the legality of launching the strike without prior congressional authorization under the 1973 War Powers Resolution. Initial U.S. polling showed Americans disapproving of the attack by roughly a two-to-one margin.',
+          },
+          {
+            label: 'Global Reactions & Aviation Halt',
+            text: 'French President Emmanuel Macron stated the strike violated international law; Russia and China condemned it; Britain expressed concern and confirmed no involvement; Mexico urged dialogue. The FAA temporarily halted commercial flights over Cuba (prompting cancellations by American Airlines, Southwest Airlines, and Viva) before airspace gradually reopened by December 31, 2026.',
+          },
+        ],
+      },
+    ],
+    timeline: [
+      {
+        id: 'hp-t1',
+        timestamp: 'DEC 28, 2026 · 01:25 EST',
+        title: 'PRESIDENTIAL AUTHORIZATION',
+        description:
+          'U.S. President Donald Trump gives the go-ahead for pre-dawn airstrikes targeting Havana Harbor.',
+        media: {
+          type: 'photo',
+          src: '/images/havana-3.jpg',
+          caption: 'FIG 01 // SATELLITE IMAGERY — TARGETED HAVANA HARBOR WAREHOUSES',
+        },
+      },
+      {
+        id: 'hp-t2',
+        timestamp: 'DEC 28, 2026 · 01:57 EST',
+        title: 'HAVANA HARBOR AIRSTRIKES',
+        description:
+          'USAF F-35A stealth jets under U.S. Southern Command strike the La Habana Naval Shipyard and four military warehouses from outside Cuban airspace; six explosions heard in Havana.',
+        media: {
+          type: 'photo',
+          src: '/images/havana-1.jpg',
+          caption: 'FIG 02 // LA HABANA NAVAL SHIPYARD STRUCTURAL COLLAPSE',
+        },
+      },
+      {
+        id: 'hp-t3',
+        timestamp: 'DEC 28–31, 2026',
+        title: 'AVIATION HALT & LEGAL FALLOUT',
+        description:
+          'FAA temporarily halts commercial flights over Cuba as UN Charter Article 2(4) and 1973 War Powers Resolution challenges mount; airspace gradually reopens by Dec 31.',
+        media: {
+          type: 'photo',
+          src: '/images/havana-2.jpg',
+          caption: 'FIG 03 // ON-SITE INSPECTION TEAM AT DAMAGED PORT FACILITY',
+        },
+      },
+    ],
+    videos: [
+      {
+        id: 'hp-v1',
+        title: 'SATELLITE IMAGERY — HAVANA PORT STRIKES AFTERMATH',
+        duration: '01:00',
+        src: '/videos/havana-port-strikes.mp4',
+        poster: '/images/havana-3.jpg',
+        caption: 'Satellite imagery capturing aftermath of U.S. strikes on Havana Port.',
+      },
+    ],
+    photos: [
+      {
+        id: 'hp-p1',
+        src: '/images/havana-3.jpg',
+        caption: 'FIG 01 // SATELLITE IMAGERY — TARGETED HAVANA HARBOR WAREHOUSES',
+      },
+      {
+        id: 'hp-p2',
+        src: '/images/havana-1.jpg',
+        caption: 'FIG 02 // LA HABANA NAVAL SHIPYARD STRUCTURAL COLLAPSE',
+      },
+      {
+        id: 'hp-p3',
+        src: '/images/havana-2.jpg',
+        caption: 'FIG 03 // ON-SITE INSPECTION TEAM AT DAMAGED PORT FACILITY',
+      },
+    ],
+    caseFiles: [
+      {
+        id: 'hp-cf1',
+        code: 'REC-01 // SOUTHCOM & LEGAL REVIEW LOG',
+        operationName: 'Havana Port Strikes (Dec 28, 2026)',
+        participatingUnits: 'U.S. Southern Command (SOUTHCOM), USAF F-35A Stealth Fighter Wing',
+        keyFigures:
+          'President Donald Trump, SecDef Pete Hegseth, President Miguel Díaz-Canel, President Emmanuel Macron',
+        outcome:
+          'Four military warehouses and naval shipyard infrastructure struck; 1 injured reported by Havana; temporary FAA flight halt and international legal condemnation.',
+        sources:
+          'AFP Reporting, White House / Pentagon Statements, Amnesty International, FAA NOTAM Logs.',
+        drawerNote:
+          'Most direct U.S. military action against Cuba since the 1961 Bay of Pigs Invasion; eighth country struck by the U.S. during Trump’s second term.',
+      },
+    ],
+  },
 }
 
 export function getDossierBySlug(slug) {
