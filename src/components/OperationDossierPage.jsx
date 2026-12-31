@@ -494,20 +494,42 @@ export default function OperationDossierPage({
                             >
                                 {dossier.youtubeEmbed && (
                                     <div className="bg-white border border-black/15 p-3 md:p-5">
-                                        <div className="rounded-[16px] md:rounded-[24px] overflow-hidden aspect-video w-full bg-black">
+                                        <div
+                                            className={`rounded-[16px] md:rounded-[24px] overflow-hidden bg-black ${
+                                                dossier.youtubeEmbed.isShort
+                                                    ? 'w-full max-w-sm mx-auto aspect-[9/16]'
+                                                    : 'aspect-video w-full'
+                                            }`}
+                                        >
                                             <iframe
                                                 src={dossier.youtubeEmbed.url}
-                                                title={dossier.youtubeEmbed.label}
+                                                title={dossier.youtubeEmbed.title || dossier.youtubeEmbed.label}
                                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                                                 allowFullScreen
+                                                loading="lazy"
                                                 className="w-full h-full border-0"
                                             />
                                         </div>
-                                        <div className="mt-3 flex items-center justify-between gap-4">
+                                        <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
                                             <span className="bg-[#D3FD50] text-black px-2.5 py-0.5 font-mono text-[11px] font-semibold uppercase tracking-[0.14em]">
                                                 {dossier.youtubeEmbed.label}
                                             </span>
+                                            {dossier.youtubeEmbed.sourceUrl && (
+                                                <a
+                                                    href={dossier.youtubeEmbed.sourceUrl}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="inline-flex items-center rounded-full border border-black px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-black hover:bg-[#D3FD50] transition-colors"
+                                                >
+                                                    {dossier.youtubeEmbed.sourceLabel || 'Original Report ↗'}
+                                                </a>
+                                            )}
                                         </div>
+                                        {dossier.youtubeEmbed.caption && (
+                                            <p className="mt-3 text-sm text-black/75 leading-relaxed">
+                                                {dossier.youtubeEmbed.caption}
+                                            </p>
+                                        )}
                                     </div>
                                 )}
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
