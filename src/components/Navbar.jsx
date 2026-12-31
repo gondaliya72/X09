@@ -24,17 +24,17 @@ export default function Navbar({ onOpenMenu }) {
       {/* Left Brand & Center Links */}
       <header
         style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-        className={`fixed top-0 left-0 right-0 z-50 h-14 text-[#F5F2EE] transition-colors duration-300 ${isScrolled
+        className={`fixed top-0 left-0 right-0 z-50 h-auto py-2 md:py-0 md:h-14 text-[#F5F2EE] transition-colors duration-300 ${isScrolled
           ? 'bg-[#0A0909]/80 backdrop-blur-md border-b border-[#2A2020]'
           : 'bg-transparent'
           }`}
       >
-        <div className="relative w-full h-full pl-6 md:pl-10 pr-40 sm:pr-56 flex items-center justify-between gap-4">
+        <div className="relative w-full h-full pl-2 md:pl-10 pr-40 sm:pr-56 flex items-center justify-between gap-4">
           <a
             href="#top"
             className="inline-flex items-center gap-3 text-[#F5F2EE] cursor-pointer shrink-0"
           >
-            <X09Logo className="h-7 md:h-9 w-auto" />
+            <X09Logo className="h-[42px] md:h-9 w-auto" />
           </a>
 
           <nav
@@ -65,7 +65,7 @@ export default function Navbar({ onOpenMenu }) {
         type="button"
         onClick={onOpenMenu}
         aria-label="Open category menu"
-        className="group fixed top-0 right-0 z-[55] bg-[#000000] w-[210px] h-[44px] px-5 flex items-center justify-end overflow-hidden cursor-pointer"
+        className="group fixed top-0 right-0 z-[55] bg-[#000000] w-[48vw] md:w-[210px] h-[50px] md:h-[44px] px-4 md:px-5 flex items-center justify-end overflow-hidden cursor-pointer"
       >
         <span
           aria-hidden="true"
