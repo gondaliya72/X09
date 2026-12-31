@@ -62,7 +62,7 @@ export function K72HeaderNav({
       </div>
 
       {/* Top-Left Crisp Black X09 Logo */}
-      <header className="fixed top-4 left-4 md:top-0 md:left-0 z-50 md:h-14 md:pl-4 flex items-center">
+      <header className="fixed top-2 left-2 md:top-0 md:left-0 z-50 md:h-14 md:pl-4 flex items-center">
         <a
           href="/"
           onClick={(e) => {
@@ -71,7 +71,7 @@ export function K72HeaderNav({
           }}
           className="inline-flex items-center text-[#000000] cursor-pointer"
         >
-          <X09Logo className="h-5 md:h-9 w-auto" />
+          <X09Logo className="h-[42px] md:h-9 w-auto" />
         </a>
       </header>
 
@@ -80,7 +80,7 @@ export function K72HeaderNav({
         type="button"
         onClick={() => setMobileMenuOpen(true)}
         aria-label="Open mobile category menu"
-        className="md:hidden fixed top-3 right-3 z-[60] min-h-[44px] min-w-[44px] px-3.5 bg-black text-white flex items-center justify-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-wider cursor-pointer active:bg-[#D3FD50] active:text-black transition-colors"
+        className="md:hidden fixed top-0 right-0 z-[60] w-[48vw] h-[50px] px-4 bg-black text-white flex items-center justify-end gap-2.5 font-mono text-[11px] font-semibold uppercase tracking-wider cursor-pointer active:bg-[#D3FD50] active:text-black transition-colors"
       >
         <span>MENU</span>
         <span className="flex flex-col gap-[3.5px] items-end" aria-hidden="true">
