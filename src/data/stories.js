@@ -168,19 +168,18 @@ export const archiveCases = [
     route: '/case/operation-epic-fury',
   },
   {
-    id: 'black-hawk-down',
-    caseNumber: 'OPS-1993',
-    title: 'Battle of Mogadishu',
-    year: '1993',
-    location: 'MOGADISHU, SOMALIA',
-    accent: '#E63946',
+    id: 'havana-port-strikes',
+    caseNumber: 'OPS-2026',
+    title: 'HAVANA PORT STRIKES',
+    year: '2026',
+    location: 'Havana Harbor, Cuba (~145 km from Florida)',
+    accent: '#D3FD50',
     category: 'operations',
     categories: ['operations'],
     summary:
-      'Operation Gothic Serpent escalated into a 15-hour urban battle after two MH-60 Black Hawk helicopters were shot down over Mogadishu.',
-    image:
-      'https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=80',
-    route: '/case/black-hawk-down',
+      'Pre-dawn stealth airstrikes hit a naval shipyard and military warehouses in Havana Harbor, closing out 2026 with the most direct U.S. military action against Cuba since 1961 amid sharp legal scrutiny under the 1973 War Powers Resolution.',
+    image: '/images/havana-3.jpg',
+    route: '/case/havana-port-strikes',
   },
   {
     id: 'stuxnet-olympic',
