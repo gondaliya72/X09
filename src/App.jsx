@@ -11,6 +11,7 @@ import ScrollProgressBar from './components/ScrollProgressBar'
 import OperationDossierPage from './components/OperationDossierPage'
 import MenuOverlay from './components/MenuOverlay'
 import CategoryArchive from './components/CategoryArchive'
+import Snowfall from './components/Snowfall'
 import FilmGrain from './components/FilmGrain'
 import ShutterTransition from './components/ShutterTransition'
 import InitialShutterReveal from './components/InitialShutterReveal'
@@ -187,6 +188,7 @@ function App() {
 
     return (
       <div className="min-h-screen bg-[#0A0909] text-[#F5F2EE]">
+        <Snowfall />
         <Navbar onOpenMenu={openMenu} />
         <main>
           <HeroSection />
